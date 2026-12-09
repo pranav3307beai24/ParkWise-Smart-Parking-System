@@ -1,0 +1,739 @@
+{
+  "meta": {
+    "totalSlots": 60
+  },
+  "slots": [
+    {
+      "id": "A-01",
+      "zone": "A",
+      "floor": "G",
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 11,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-02",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 14,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-03",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 17,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-04",
+      "zone": "A",
+      "floor": "G",
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 20,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-05",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 23,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-06",
+      "zone": "A",
+      "floor": "G",
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 26,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-07",
+      "zone": "A",
+      "floor": "G",
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 29,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-08",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 32,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-09",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 35,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-10",
+      "zone": "A",
+      "floor": "G",
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 38,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-11",
+      "zone": "A",
+      "floor": "G",
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 41,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-12",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 44,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-13",
+      "zone": "A",
+      "floor": "G",
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 47,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-14",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 50,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "A-15",
+      "zone": "A",
+      "floor": "G",
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 53,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-01",
+      "zone": "B",
+      "floor": 1,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 11,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-02",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 14,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-03",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 17,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-04",
+      "zone": "B",
+      "floor": 1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 20,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-05",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 23,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-06",
+      "zone": "B",
+      "floor": 1,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 26,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-07",
+      "zone": "B",
+      "floor": 1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 29,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-08",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 32,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-09",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 35,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-10",
+      "zone": "B",
+      "floor": 1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 38,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-11",
+      "zone": "B",
+      "floor": 1,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 41,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-12",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 44,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-13",
+      "zone": "B",
+      "floor": 1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 47,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-14",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 50,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "B-15",
+      "zone": "B",
+      "floor": 1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 53,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-01",
+      "zone": "C",
+      "floor": 2,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 11,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-02",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 14,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-03",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 17,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-04",
+      "zone": "C",
+      "floor": 2,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 20,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-05",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 23,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-06",
+      "zone": "C",
+      "floor": 2,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 26,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-07",
+      "zone": "C",
+      "floor": 2,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 29,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-08",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 32,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-09",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 35,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-10",
+      "zone": "C",
+      "floor": 2,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 38,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-11",
+      "zone": "C",
+      "floor": 2,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 41,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-12",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 44,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-13",
+      "zone": "C",
+      "floor": 2,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 47,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-14",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 50,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "C-15",
+      "zone": "C",
+      "floor": 2,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 53,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-01",
+      "zone": "D",
+      "floor": -1,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 11,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-02",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 14,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-03",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 17,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-04",
+      "zone": "D",
+      "floor": -1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 20,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-05",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 23,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-06",
+      "zone": "D",
+      "floor": -1,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 26,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-07",
+      "zone": "D",
+      "floor": -1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 29,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-08",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 32,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-09",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 35,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-10",
+      "zone": "D",
+      "floor": -1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 38,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-11",
+      "zone": "D",
+      "floor": -1,
+      "type": "ev",
+      "pricePerHour": 75,
+      "distanceFromEntry": 41,
+      "features": [
+        "ev-charging",
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-12",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 44,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-13",
+      "zone": "D",
+      "floor": -1,
+      "type": "bike",
+      "pricePerHour": 25,
+      "distanceFromEntry": 47,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-14",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 50,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    },
+    {
+      "id": "D-15",
+      "zone": "D",
+      "floor": -1,
+      "type": "car",
+      "pricePerHour": 50,
+      "distanceFromEntry": 53,
+      "features": [
+        "covered",
+        "cctv"
+      ]
+    }
+  ]
+}
